@@ -1,0 +1,65 @@
+{
+  "repository": "https://github.com/FreeRTOS/coreMQTT",
+  "tag": "v2.3.1",
+  "commit": "2beef04725328923e05e576b884212d53ec97af7",
+  "archive_url": "https://codeload.github.com/FreeRTOS/coreMQTT/zip/refs/tags/v2.3.1",
+  "archive_sha256": "9883a4e54da10f3d958e267f129998f69a8c9b45b3c744153acfe1bb1e42851e",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "94cc14d7cce318fe677b0490a21732ac40193d38c370f47c58f4759345da2ac6"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+    },
+    {
+      "path": "README.md",
+      "sha256": "14bdee14f588e6a3d30c053f70877035767aee0d025d10da31e57c668cdf198a"
+    },
+    {
+      "path": "mqttFilePaths.cmake",
+      "sha256": "40ee4b2022a23805a8bd4902404e6c3fe32a6ba0981d9ca7d2ac8521859c8d11"
+    },
+    {
+      "path": "source/core_mqtt.c",
+      "sha256": "98cfdd1651acd725296164e9a865c51d0cd137b531a54e2e0c937846c202de0c"
+    },
+    {
+      "path": "source/core_mqtt_serializer.c",
+      "sha256": "1e4bf5a2b307f37f3cbc83a898e9c6b89b873daf93968fddb81eac06bb113c0b"
+    },
+    {
+      "path": "source/core_mqtt_state.c",
+      "sha256": "af5c215f11692c7ced8a90b9d6f9c9c23d2476538ff77a38952945f642fbc8cf"
+    },
+    {
+      "path": "source/include/core_mqtt.h",
+      "sha256": "2c49f123cf30d07607c0d7589fcc466906dbdc7d19662b5c834869b8763c40f9"
+    },
+    {
+      "path": "source/include/core_mqtt_config_defaults.h",
+      "sha256": "e56ff8c4e440be37d4ca413315f10c503fe47d558922b78830aef18878f9f9cd"
+    },
+    {
+      "path": "source/include/core_mqtt_serializer.h",
+      "sha256": "7d14754eda1efc43b8f7e85ccb0b03bcbae363444a6f22c11b6850e5d094aa23"
+    },
+    {
+      "path": "source/include/core_mqtt_state.h",
+      "sha256": "97a82665b7a363c4dfce018066cff913d03ac04848058b5e458d694f6e2f2ae7"
+    },
+    {
+      "path": "source/include/stdbool.readme",
+      "sha256": "3b5fea454a7ffd75a0dc1a752e10ab00f56e9f07141a7a1cd420b0ba3a979090"
+    },
+    {
+      "path": "source/include/stdint.readme",
+      "sha256": "dd6b448c2e42251785a058360c728511a87282f159819b274ae1a976172ee586"
+    },
+    {
+      "path": "source/interface/transport_interface.h",
+      "sha256": "2118819dd0f7d2e64c312f071c0d4ab688d2fa36a659b91aeab557d888ac1c73"
+    }
+  ]
+}
